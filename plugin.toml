@@ -1,0 +1,9 @@
+id          = "conductor"
+name        = "Conductor"
+icon        = "music-note"
+size        = "large"
+mode        = "live"
+run         = ["python", "main.py"]
+page_size   = [568, 330]
+description = "Conducting patterns for 2, 3, 4 and 6 beats, with a moving point and optional click."
+version     = "1.3.0"
